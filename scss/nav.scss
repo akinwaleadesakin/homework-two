@@ -1,0 +1,24 @@
+nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 80px;
+  background: rgba(232, 217, 232, 0.9);
+  display: flex;
+  align-items: center;
+  z-index: 1000;
+
+  ul {
+    list-style: none;
+    display: flex;
+    justify-content: space-around;
+    width: 100%;
+  }
+
+  a {
+    text-decoration: none;
+    color: #4a3b3b;
+    font-weight: bold;
+  }
+}
